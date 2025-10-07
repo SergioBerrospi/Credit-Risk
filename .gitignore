@@ -1,0 +1,6 @@
+dataset/
+home-credit-default-risk/
+venv/
+application_test_aai.csv
+home-credit-default-risk.zip
+.pytest_cache/
